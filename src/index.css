@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender: #E9DDF8;
+  --color-soft-purple: #B9A3DD;
+  --color-mint: #D9F0E4;
+  --color-sage: #A9CBB7;
+  --color-pastel-blue: #DCEBFA;
+  --color-peach: #FFE2D2;
+  --color-soft-yellow: #FFF2C9;
+  --color-cream: #FFFCF6;
+  --color-ink: #343348;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFCF6;
+    color: #343348;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FFFCF6;
+    color: #343348;
+    min-height: 100vh;
+  }
+}
+
+/* Soft pastel card shadow & micro-interactions */
+.lab-card {
+  background: #ffffff;
+  border: 1px solid rgba(52, 51, 72, 0.08);
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px -12px rgba(52, 51, 72, 0.08), 0 2px 8px -2px rgba(52, 51, 72, 0.04);
+}
+
+.lab-card-soft {
+  border: 1px solid rgba(52, 51, 72, 0.08);
+  border-radius: 1.25rem;
+  box-shadow: 0 6px 20px -10px rgba(52, 51, 72, 0.07);
+}
+
+/* Subtle lab dot grid background for molecular workspaces */
+.lab-grid-bg {
+  background-color: #FFFCF6;
+  background-image: radial-gradient(rgba(185, 163, 221, 0.35) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFCF6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D2EA;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B9A3DD;
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buka HydroLab — Laboratorium Virtual Hidrokarbon</title>
+    <meta http-equiv="refresh" content="0; url=http://localhost:5173/" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        background: #fffcf6;
+        color: #343348;
+      }
+      .card {
+        max-width: 480px;
+        padding: 32px;
+        border-radius: 24px;
+        background: #ffffff;
+        border: 1px solid rgba(52, 51, 72, 0.1);
+        box-shadow: 0 12px 30px -12px rgba(52, 51, 72, 0.14);
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: #e9ddf8;
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+      p {
+        margin: 0 0 20px;
+        font-size: 14px;
+        line-height: 1.6;
+        opacity: 0.85;
+      }
+      a.btn {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 14px;
+        background: #343348;
+        color: #fffcf6;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      code {
+        background: #f3effa;
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">HydroLab · Kimia SMA Kelas XI</div>
+      <h1>HydroLab</h1>
+      <p>
+        Mengalihkan ke laboratorium virtual interaktif di
+        <strong>http://localhost:5173/</strong>.<br />
+        Jika halaman tidak terbuka otomatis, klik tombol di bawah ini (pastikan server <code>npm run dev</code> sedang berjalan).
+      </p>
+      <a class="btn" href="http://localhost:5173/">Buka HydroLab Sekarang</a>
+    </div>
+  </body>
+</html>
